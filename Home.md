@@ -126,6 +126,6 @@ The aim of the lxHive is to eventually achieve full (100%) compatibility with AD
 
 lxHive follows the guidelines of semantic versioning, as described [here](http://semver.org/).
 
-## Developer guidelines
+## Development guidelines
 
 If you're a developer, we greatly encourage you to open issues, make enhancements and fix any bugs you might. When doing so, you should follow our [[development guidelines|Development guidelines]].
