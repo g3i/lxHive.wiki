@@ -1,6 +1,6 @@
 # ![lxHive](./public/assets/images/lxHive.logo.colours-h.png)
 
-###Introduction
+##Introduction
 
 lxHive is a new LRS (Learning Record Store) It is actively developed by Brightcookie Inc. It's main intent is to be an intersection between flexibility, readability and speed.
     
@@ -15,7 +15,7 @@ lxHive is a new LRS (Learning Record Store) It is actively developed by Brightco
 
 * 1.0.3
 
-###Installation
+##Installation
 
 #### Requirements
 
@@ -49,7 +49,7 @@ These include:
 An additional `count` parameter is provided in the root of the returned document to help developers iterate through all of the Statements.
     
     
-### Extending lxHive
+## Extending lxHive
 
 Extending lxHive is easy. It's as simple as creating a new Composer package and including it in the composer.json file.
 
@@ -59,11 +59,11 @@ lxHive was written ground up with the goal of being easily extensible. As such, 
 
 A complete tutorial to creating a new Plus endpoint can be found in [[Creating a new plus endpoint|Creating a new plus endpoint]].
 
-### xAPI Versioning
+## xAPI Versioning
 
 When issuing all requests, except to /about and /oauth endpoints, you must include the X-API-Version header, so that lxHive knows by which version of the xAPI spec it should treat your request. As a result of careful planning, lxHive is inherently backwards and forwards compatible, meaning your xAPI-reliant apps will never stop working.
 
-### Authorisation model
+## Authorisation model
 
 #### Clients
 
@@ -81,7 +81,7 @@ lxHive supports basic authentication as a method to authenticate. At the moment,
 
 lxHive supports OAuth 2.0 out of the box. Currently, we support the "Auth Code" flow. It is the preferred method of authentication when dealing with end users (people).
     
-### Administration
+## Administration
 
 #### Using the console
 
@@ -112,7 +112,7 @@ user
 
 Several aspects of lxHive are controller via YAML configuration files. These are located in the src/xAPI/Config directory. The defaults are in `Config.yml`, however you can override them in `Config.production.yml` or `Config.production.yml` files. The default mode is `production`, however, when developing, you can change by setting the `SLIM_MODE` to `development`.
 
-### Functional tests
+## Functional tests
 
 The aim of the lxHive is to eventually achieve full (100%) compatibility with ADL's official test suite. We also regularly perform tests using other tools such as our own proprietary test suite, which is available [here](https://github.com/Brightcookie/lxHive-tests).
 
@@ -122,10 +122,10 @@ The aim of the lxHive is to eventually achieve full (100%) compatibility with AD
 | ADL test suite | NaN% passing |
 | Jasmine test suite | 100% passing |
 
-### Semantic versioning
+## Semantic versioning
 
 lxHive follows the guidelines of semantic versioning, as described [here](http://semver.org/).
 
-### Developer guidelines
+## Developer guidelines
 
 If you're a developer, we greatly encourage you to open issues, make enhancements and fix any bugs you might. When doing so, you should follow our [[developer guidelines|Developer guidelines]].
