@@ -1,6 +1,9 @@
 ## Intro
 You can create a temporary token for basic authentication associated with a specific user. A great use-case for this function is the creation of temporary authentication tokens by a trusted resource, such as an LMS that is used to launch activities that communicate directly with lxHive. 
 
+Here's an example workflow that we had in mind.
+![LMS-LRS workflow](https://www.dropbox.com/s/04yh19yce8ebp1m/Screenshot%202015-03-30%2023.09.25.png?raw=1)
+
 ## Endpoint
 The access token endpoint is available at `/auth/tokens`.
 
