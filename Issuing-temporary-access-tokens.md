@@ -10,10 +10,10 @@ The access token endpoint is available at `/auth/tokens`.
 ## CRUD
 Every CRUD verb is supported (however, PUT currently acts the same as a POST). All requests must be authenticated via an existing token (using either Basic authentication or OAuth) which has "super" privileges.
 
-### POST
+#### POST
 The full JSON body (when providing all parameters) for the POST request should looks like this.
 
-##### Request 
+###### Request 
 ````
 {
     "user": {
@@ -36,7 +36,7 @@ The full JSON body (when providing all parameters) for the POST request should l
 
 The only required parameter is user.email. If the user does not exist, one will be created (note, however, that if you omit the user.password parameter, they will not be able to login via OAuth). The permission array matches the one described in the xAPI spec, with the addition of the "super" (enables administration) and "attachments" (enables uploading attachments) permissions. expiresAt should be an ISO8601 conformant string. The default expiry time is 3600 seconds (1 hour). The default user permission (when creating a new user) is "all", enabling access to all xAPI endpoints. 
 
-##### Response
+###### Response
 ````
 [
     {
@@ -49,8 +49,8 @@ The only required parameter is user.email. If the user does not exist, one will 
 ]
 ````
 
-### DELETE
+#### DELETE
 You delete a basic access token by making a DELETE request with the query parameters "key" and "secret", containing the respective properties of the token you want to delete. A 204 No Content is then returned.
 
-### GET
+#### GET
 You can fetch an access token with a GET request by providing the query parameters "key" and "secret". The format of the response matches the one given to a POST request (useful for checking if your key has expired yet).
