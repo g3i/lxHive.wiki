@@ -128,4 +128,4 @@ lxHive follows the guidelines of semantic versioning, as described [here](http:/
 
 ## Developer guidelines
 
-If you're a developer, we greatly encourage you to open issues, make enhancements and fix any bugs you might. When doing so, you should follow our [[developer guidelines|Developer guidelines]].
+If you're a developer, we greatly encourage you to open issues, make enhancements and fix any bugs you might. When doing so, you should follow our [[development guidelines|Developer guidelines]].
