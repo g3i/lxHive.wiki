@@ -6,7 +6,7 @@ lxHive is a new LRS (Learning Record Store) It is actively developed by Brightco
     
 #### Features
 
-* Aims implement the xAPI spec in its entirety
+* Aims to implement the xAPI spec in its entirety
 * Follows PSR-0 conventions and coding standard: autoload friendly
 * Built on top of a solid and extensively tested framework - Slim
 * Tested and well-documented
@@ -52,7 +52,7 @@ Stored statements with file attachments are always served as type `application/j
     
 ## Extending lxHive
 
-Extending lxHive is easy. It's as simple as creating a new Composer package and including it in the composer.json file.
+Extending lxHive is easy. It's as simple as creating a couple new classes and adding them to your project. We are working towards adding an even simpler integration, where you'd only need to include a composer package to add a new feature.
 
 #### Plus endpoints
     
