@@ -19,7 +19,7 @@ lxHive follows the standards defined in the
 * [PSR-1](http://www.php-fig.org/psr/psr-1/) and
 * [PSR-2](http://www.php-fig.org/psr/psr-2/) documents.
 
-Since a picture - or some code - is worth a thousand words, here's a
+Some code is worth a thousand words. Here is a
 short example containing most features described below:
 
 ``` {.sourceCode .html+php}
