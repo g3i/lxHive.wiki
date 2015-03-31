@@ -1,4 +1,4 @@
-# ![lxHive](./public/assets/images/lxHive.logo.colours-h.png)
+# ![lxHive](https://github.com/Brightcookie/lxHive/raw/master/public/assets/images/lxHive.logo.png)
 
 ##Introduction
 
