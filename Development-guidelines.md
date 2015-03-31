@@ -10,17 +10,14 @@ To submit your fix or a new feature implementation, please fork the repo and ope
 This section is derived from Symfony's coding standards recommendations.
 
 When contributing code to lxHive, you must follow its coding standards.
-To make a long story short, here is the golden rule: **Imitate the
-existing lxHive code**. 
 
 Remember that the main advantage of standards is that every piece of
-code looks and feels familiar, it's not about this or that being more
-readable.
+code looks and feels familiar.
 
 lxHive follows the standards defined in the
-[PSR-0](http://www.php-fig.org/psr/psr-0/),
-[PSR-1](http://www.php-fig.org/psr/psr-1/) and
-[PSR-2](http://www.php-fig.org/psr/psr-2/) documents.
+* [PSR-0](http://www.php-fig.org/psr/psr-0/),
+* [PSR-1](http://www.php-fig.org/psr/psr-1/) and
+* [PSR-2](http://www.php-fig.org/psr/psr-2/) documents.
 
 Since a picture - or some code - is worth a thousand words, here's a
 short example containing most features described below:
@@ -114,8 +111,9 @@ class FooBar
 ```
 
 ##### Project structure
-* We strictly follow a MVCS (Model-View-Controller-Service) pattern. It is your responsibility to follow it - Models in this case are the Collections and Document namespaces, Views are in the View namespace, the Controllers are in the Resources namespace and the Services are in the Service namespace.
-* We follow [SOLID](http://en.wikipedia.org/wiki/SOLID_%28object-oriented_design%29) principles of object-oriented design.
+* We strictly follow a MVCS (Model-View-Controller-Service) pattern. Models in this case are the Collections and Document namespaces, Views are in the View namespace, the Controllers are in the Resources namespace and the Services are in the Service namespace.
+
+* Follow [the principles](http://en.wikipedia.org/wiki/SOLID_%28object-oriented_design%29) of object-oriented design.
 
 ##### File structure
 
@@ -168,4 +166,5 @@ class FooBar
 
 ##### License
 
-lxHive is released under the GPLv3 license, and the license block has to be present at the top of every PHP file, before the namespace.
+lxHive is released under the GPLv3 license.
+The license block has to be present at the top of every PHP file, before the namespace.
