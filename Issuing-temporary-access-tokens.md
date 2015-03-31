@@ -35,7 +35,7 @@ The full JSON body (when providing all parameters) for the POST request should l
 }
 ````
 
-The only required parameter is `user.email`. If the user does not exist, one will be created. 
+The only *strictly* required parameter is `user.email`. A new user will be created if the user doesn't exist. 
 Please note: if you omit the `user.password` parameter then the user will not be able to login via OAuth. 
 
 The permission array matches the one described in the [xAPI spec](https://github.com/adlnet/xAPI-Spec), with some additional permissions:
