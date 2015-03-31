@@ -1,7 +1,7 @@
-## Intro
+## Introduction
 You can create a temporary token for basic authentication associated with a specific user. A great use-case for this function is the creation of temporary authentication tokens by a trusted resource, such as an LMS that is used to launch activities that communicate directly with lxHive. 
 
-Here's an example workflow that we had in mind.
+Here is an example workflow that we had in mind.
 ![LMS-LRS workflow](https://www.dropbox.com/s/04yh19yce8ebp1m/Screenshot%202015-03-30%2023.09.25.png?raw=1)
 
 ## Endpoint
@@ -14,6 +14,7 @@ Every CRUD verb is supported (however, PUT currently acts the same as a POST). A
 The full JSON body (when providing all parameters) for the POST request should looks like this.
 
 ###### Request 
+
 ````
 {
     "user": {
@@ -34,7 +35,17 @@ The full JSON body (when providing all parameters) for the POST request should l
 }
 ````
 
-The only required parameter is user.email. If the user does not exist, one will be created (note, however, that if you omit the user.password parameter, they will not be able to login via OAuth). The permission array matches the one described in the xAPI spec, with the addition of the "super" (enables administration) and "attachments" (enables uploading attachments) permissions. expiresAt should be an ISO8601 conformant string. The default expiry time is 3600 seconds (1 hour). The default user permission (when creating a new user) is "all", enabling access to all xAPI endpoints. 
+The only required parameter is `user.email`. If the user does not exist, one will be created. 
+Please note: if you omit the `user.password` parameter then the user will not be able to login via OAuth. 
+
+The permission array matches the one described in the [xAPI spec](https://github.com/adlnet/xAPI-Spec), with some additional permissions:
+
+* `super`: enables administration
+* `attachments`: enables uploading attachments 
+
+`expiresAt` should be an ISO8601 conformant string. 
+
+The default expiry time is 3600 seconds (1 hour). The default user permission (when creating a new user) is `all`, enabling access to all xAPI endpoints. 
 
 ###### Response
 ````
@@ -50,7 +61,7 @@ The only required parameter is user.email. If the user does not exist, one will 
 ````
 
 #### DELETE
-You delete a basic access token by making a DELETE request with the query parameters "key" and "secret", containing the respective properties of the token you want to delete. A 204 No Content is then returned.
+You delete a basic access token by making a DELETE request with the query parameters `key` and `secret`, containing the respective properties of the token you want to delete. A 204 No Content is then returned.
 
 #### GET
-You can fetch an access token with a GET request by providing the query parameters "key" and "secret". The format of the response matches the one given to a POST request (useful for checking if your key has expired yet).
+You can fetch an access token with a GET request by providing the query parameters `key` and `secret`. The format of the response matches the one given to a POST request (useful for checking if your key has expired yet).
