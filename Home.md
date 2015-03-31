@@ -47,7 +47,8 @@ These include:
 
 * ##### Count property in Statements GET
 An additional `count` parameter is provided in the root of the returned document to help developers iterate through all of the Statements.
-    
+
+File attachments are always served as `fileUrl` when returning a statement (GET).
     
 ## Extending lxHive
 
