@@ -6,7 +6,7 @@ lxHive is a new LRS (Learning Record Store) It is actively developed by Brightco
     
 #### Features
 
-* Implements xAPI spec in its entirety
+* Aims implement the xAPI spec in its entirety
 * Follows PSR-0 conventions and coding standard: autoload friendly
 * Built on top of a solid and extensively tested framework - Slim
 * Tested and well-documented
@@ -31,11 +31,11 @@ You should use `composer` to install lxHive. It will automatically install any d
 
 #### xAPI introduction
     
-xAPI is a service that allows for statements of experience to be delivered to and stored securely in a Learning Record Store (LRS). The xApi specification is maintainted by the Advanced Distributed Learning (ADL) Initiative, sponsored by the Office of the United Stated Under Secretary of Defense for Personnel and Readiness.
+[xAPI](https://github.com/adlnet/xAPI-Spec) is a service that allows for statements of experience to be delivered to and stored securely in a Learning Record Store (LRS). The xApi specification is maintainted by the Advanced Distributed Learning (ADL) Initiative, sponsored by the Office of the United Stated Under Secretary of Defense for Personnel and Readiness.
 
 #### Supported xAPI endpoints
 
-All xAPI endpoints, as specified by the xAPI spec, which is available [here](https://github.com/adlnet/xAPI-Spec/blob/master/xAPI.md), are supported. 
+All [xAPI endpoints](https://github.com/adlnet/xAPI-Spec/blob/master/xAPI.md#AppendixF), as specified by the xAPI spec, are supported. 
 
 #### Additional endpoints and parameters
 
@@ -55,13 +55,13 @@ Extending lxHive is easy. It's as simple as creating a new Composer package and 
 
 #### Plus endpoints
     
-lxHive was written ground up with the goal of being easily extensible. As such, it is very simple to add your own endpoints in the Plus namespace. To add a new basic endpoint you will most likely create 3 files - a controller, residing in the "Resource/{version}" folder, a "Service" where you manipulate/parse any data that needs to be presented and a "View" which is then presented to the user. More advanced use cases may require adding a new MongoDB collection and documents. 
+lxHive was written ground up with the goal of being easily extensible. As such, it is simple to add your own endpoints in the Plus namespace. To add a new basic endpoint you will most likely create 3 files - a controller, residing in the "Resource/{version}" folder, a "Service" where you manipulate/parse any data that needs to be presented and a "View" which is then presented to the user. More advanced use cases may require adding a new MongoDB collection and documents. 
 
 A complete tutorial to creating a new Plus endpoint can be found in [[Creating a new plus endpoint|Creating a new plus endpoint]].
 
 ## xAPI Versioning
 
-When issuing all requests, except to /about and /oauth endpoints, you must include the X-API-Version header, so that lxHive knows by which version of the xAPI spec it should treat your request. As a result of careful planning, lxHive is inherently backwards and forwards compatible, meaning your xAPI-reliant apps will never stop working.
+When issuing all requests, except to /about and /oauth endpoints, you must include the `X-API-Version` header, so that lxHive knows by which version of the xAPI spec it should treat your request. As a result of careful planning, lxHive is inherently backwards and forwards compatible, meaning your xAPI-reliant apps will never stop working.
 
 ## Authorisation model
 
@@ -75,19 +75,20 @@ An agent is classified as a Person, which is the actual end-user performing all 
     
 #### Basic authentication
 
-lxHive supports basic authentication as a method to authenticate. At the moment, setting up a basic token is recommended for machine-to-machine communication and for creation of administrative supertokens. 
+lxHive supports basic authentication as a method to authenticate. At the moment, setting up a basic token is recommended for machine-to-machine communication and for creation of administrative *supertokens*. 
     
 #### OAuth
 
-lxHive supports OAuth 2.0 out of the box. Currently, we support the "Auth Code" flow. It is the preferred method of authentication when dealing with end users (people).
+lxHive supports OAuth 2.0 out of the box. Currently, we support the "Auth Code" flow. It is the preferred method of authentication when dealing with end users (real humans).
     
 ## Administration
 
 #### Using the console
 
-The X tool is the lxHive administrators' best friend. It enables you to administrate all parts of the LRS, ranging from setting up MongoDB indexes, adding OAuth clients, Basic auth tokens, new users, etc. This goes without saying, but you should restrict access to this tool only to administrators, as it provides full access to all LRS data.
+The **X** tool is the lxHive administrators' best friend. It enables you to administrate all parts of the LRS, ranging from setting up MongoDB indexes, adding OAuth clients, Basic auth tokens, new users, etc. This goes without saying, but you should restrict access to this tool only to administrators, as it provides full access to all LRS data.
 
 ** This is the current command set available via X: **
+
 ````
 Available commands:
  help                  Displays help for a command
