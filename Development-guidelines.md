@@ -111,7 +111,9 @@ class FooBar
 ```
 
 ##### Project structure
-* We strictly follow a MVCS (Model-View-Controller-Service) pattern. Models in this case are the Collections and Document namespaces, Views are in the View namespace, the Controllers are in the Resources namespace and the Services are in the Service namespace.
+* We strictly follow a MVCS (Model-View-Controller-Service) pattern. 
+
+Models in this case are the Collections and Document namespaces, Views are in the View namespace, the Controllers are in the Resources namespace and the Services are in the Service namespace.
 
 * Follow [the principles](http://en.wikipedia.org/wiki/SOLID_%28object-oriented_design%29) of object-oriented design.
 
