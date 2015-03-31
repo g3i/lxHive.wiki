@@ -115,7 +115,7 @@ class FooBar
 
 Models in this case are the Collections and Document namespaces, Views are in the View namespace, the Controllers are in the Resources namespace and the Services are in the Service namespace.
 
-* Follow [the principles](http://en.wikipedia.org/wiki/SOLID_%28object-oriented_design%29) of object-oriented design.
+* Follow the [SOLID](http://en.wikipedia.org/wiki/SOLID_%28object-oriented_design%29) principles of object-oriented design.
 
 ##### File structure
 
