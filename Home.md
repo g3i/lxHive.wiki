@@ -64,6 +64,11 @@ A complete tutorial to creating a new Plus endpoint can be found in [[Creating a
 
 When issuing all requests, except to /about and /oauth endpoints, you must include the `X-API-Version` header, so that lxHive knows by which version of the xAPI spec it should treat your request. As a result of careful planning, lxHive is inherently backwards and forwards compatible, meaning your xAPI-reliant apps will never stop working.
 
+## Server modes
+
+lxHive can run either in development or production mode. When in development mode, stack traces are printed when errors and exceptions are raised instead of their xAPI spec counterparts. **This is important when testing xAPI spec compliance, as you will get several failures if you do not switch to production mode.**
+The server mode can be specified during setup, written directly in your Config.yml file or overridden using the SLIM_MODE environment variable. The names of the modes for production and development are "production" and "development", respectively.
+
 ## Authorisation model
 
 #### Clients
