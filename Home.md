@@ -95,7 +95,7 @@ The **X** tool is the lxHive administrators' best friend. It enables you to admi
 
 ** This is the current command set available via X: **
 
-````
+```
 Available commands:
  help                  Displays help for a command
  list                  Lists commands
@@ -113,7 +113,23 @@ setup
  setup:oauth           Sets up default OAuth scopes
 user
  user:create           Creates a new user
-````
+```
+
+**Tip:** Multi-select commands accept comma-separated values
+
+```
+Please select which permissions you would like to enable (defaults to super). If you select super, all other permissions are also inherited: 
+  [0] super
+  [1] statements/read
+  [2] statements/read/mine
+  [3] attachments
+  [4] state
+  [5] profile
+  [6] define
+  [7] all/read
+  [8] all
+ > 1,3,4
+```
 
 #### Using the configuration files
 
