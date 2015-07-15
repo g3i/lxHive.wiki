@@ -10,3 +10,4 @@
 * fix: Routing(RM#1624)
 * CLI: same error handler as core app (RM#1705)
 * mongo errors to xAPI conform errors (RM#1556)
+* fix activity validation for activity profiles (#9)
