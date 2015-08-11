@@ -50,15 +50,29 @@ The default expiry time is 3600 seconds (1 hour). The default user permission (w
 
 ###### Response
 ````
-[
+{
+  "key": "aps8ULsOYw63pv5Yl7RNhwlsaqIGbshydyj3xd5Y",
+  "secret": "wz3zoXsY0HdiZecVdSbLqnxBapYcEIehuqtgDfhT",
+  "expiresAt": 123123123123,
+  "expiresIn": 121683831139,
+  "createdAt": 1439291984,
+  "expired": false,
+  "scopes": [
     {
-        "userId": 1,
-        "key": "dasdasfasgfasd",
-        "secret": "asdasdafasd",
-        "expiresAt": "2015-05-05T12:00:00Z",
-        "createdAt": "2015-04-04T12:00:00Z"
+      "name": "all",
+      "description": "Full access"
     }
-]
+  ],
+  "user": {
+    "email": "jakob@qy.si",
+    "permissions": [
+      {
+        "name": "all",
+        "description": "Full access"
+      }
+    ]
+  }
+}
 ````
 
 #### DELETE
