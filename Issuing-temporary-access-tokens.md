@@ -44,7 +44,7 @@ The permission array matches the one described in the [xAPI spec](https://github
 * `super`: enables administration
 * `attachments`: enables uploading attachments 
 
-`expiresAt` should be an ISO8601 conformant string. 
+`expiresAt` should be an ISO8601 conformant string OR a unix timestamp. 
 
 The default expiry time is 3600 seconds (1 hour). The default user permission (when creating a new user) is `all`, enabling access to all xAPI endpoints. 
 
