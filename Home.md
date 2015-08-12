@@ -20,7 +20,7 @@ lxHive is a new LRS (Learning Record Store) It is actively developed by Brightco
 #### Requirements
 
   * MongoDb
-  * PHP >= 5.4,
+  * PHP >= 5.4, with [mongo extension](http://php.net/manual/en/mongo.installation.php)
   * Composer
   * OpenSSL
   * (optional) PHPUnit to run tests.
