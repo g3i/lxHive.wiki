@@ -1,4 +1,4 @@
-Note: This milestone is is not set in stone yet. Discussed improvements:
+Note: This milestone is not set in stone yet. Discussed improvements:
 
 * CMI interaction validation layer
 * consolidate error output (#20, #12 ... general consolidation of JSON schema error output)
