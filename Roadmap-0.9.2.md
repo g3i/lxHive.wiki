@@ -5,6 +5,8 @@
 
 PLUS (reporting)
 
+TODO: cleanup
+
 * distinct GET bulk agents queries (Joerg) // for my APIkey
 * activities search: `/plus/acitivties?where={"key":"value"}` // a mongo query
 * statements search /plus/statements?mlimit=5&order=ASC // mlimit == Mongo limit (not xAPI limit), returns first 5 smt, plus pagination
