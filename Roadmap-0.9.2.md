@@ -1,30 +1,10 @@
+Note: This milestone is is not set in stone yet. Discussed improvements:
 
 * CMI interaction validation layer
-* consolidate error output
-* oAuth2: Resource Owner Password Credentials Grant (BB #47)
-
-Suggested PLUS endpoints (reporting)
-
-* distinct GET bulk agents queries
-```
-GET /plus/agents
-//  all agents within within the scope of my APIkey
-```
-* activities search: 
-```
-GET /plus/acitivties?where={"key":"value"} 
-// a mongo query,  within the scope of my APIkey
-```
-
-* statements search 
-```
-GET /plus/statements?mlimit=5&order=ASC 
-// mlimit == Mongo limit (not xAPI limit), returns first 5 smt, plus pagination
-```
-
-* statements search 
-```
-/plus/statements?key=result&where={"key":"value"} // a mongo query
-/plus/statements?key=authority&where={"key":"value"} // a mongo query
-/plus/statements?key=context&where={"key":"value"} // a mongo query
-```
+* consolidate error output (#20, #12 ... general consolidation of JSON schema error output)
+* oAuth2: Resource Owner Password Credentials Grant (#5)
+* Logger enhancements (#19)
+* custom oAuth login theme (#17)
+* extend Attachments req/resp
+* include own agent profile in auth response (#11)
+* PLUS queries for better reporting (#6)
