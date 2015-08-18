@@ -7,7 +7,7 @@ PLUS endpoint suggestions (reporting)
 
 * distinct GET bulk agents queries
 ```
-GET plus/agents
+GET /plus/agents
 //  all agents within within the scope of my APIkey
 ```
 * activities search: 
