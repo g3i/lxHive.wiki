@@ -3,7 +3,7 @@
 * consolidate error output
 * oAuth2: Resource Owner Password Credentials Grant (BB #47)
 
-PLUS endpoint suggestions (reporting)
+Suggested PLUS endpoints (reporting)
 
 * distinct GET bulk agents queries
 ```
