@@ -1,7 +1,6 @@
 0.9.1
 * Meta collection, Spam - log auth/apikey on all POST/PUT/DELETE requests (RM#3047)
 * Include StatementRefs in StatementResults (#1)
-* custom theme for Oauth login (see also #8 and RM#1596)
 * ADL tests: 100% conformance for statements api (various RM issues, re-test)
 
 0.9.0 issues
