@@ -2,7 +2,7 @@
 
 ##Introduction
 
-lxHive is a new LRS (Learning Record Store) It is actively developed by Brightcookie Inc. It's main intent is to be an intersection between flexibility, readability and speed.
+lxHive is a new LRS (Learning Record Store), actively developed by Brightcookie Inc. It's main intent is to be an intersection between flexibility, readability and speed.
     
 #### Features
 
@@ -23,7 +23,7 @@ lxHive is a new LRS (Learning Record Store) It is actively developed by Brightco
   * PHP >= 5.4, with [mongo extension](http://php.net/manual/en/mongo.installation.php)
   * Composer
   * OpenSSL
-  * (optional) PHPUnit to run tests.
+  * (optional) PHPUnit to run unit tests.
 
 You should use `composer` to install lxHive. It will automatically install any dependencies you might need and want.
 
@@ -31,7 +31,7 @@ You should use `composer` to install lxHive. It will automatically install any d
 
 #### xAPI introduction
     
-[xAPI](https://github.com/adlnet/xAPI-Spec) is a service that allows for statements of experience to be delivered to and stored securely in a Learning Record Store (LRS). The xApi specification is maintainted by the Advanced Distributed Learning (ADL) Initiative, sponsored by the Office of the United Stated Under Secretary of Defense for Personnel and Readiness.
+[xAPI](https://github.com/adlnet/xAPI-Spec) is a service that allows for statements of experience to be delivered to and stored securely in a Learning Record Store (LRS). The xAPI specification is maintainted by the Advanced Distributed Learning (ADL) Initiative, sponsored by the Office of the United States Under Secretary of Defense for Personnel and Readiness.
 
 #### Supported xAPI endpoints
 
@@ -52,7 +52,7 @@ Stored statements with file attachments are always served as type `application/j
     
 ## Extending lxHive
 
-Extending lxHive is easy. It's as simple as creating a couple new classes and adding them to your project. We are working towards adding an even simpler integration, where you'd only need to include a composer package to add a new feature.
+Extending lxHive is easy. It's as simple as creating a couple new classes and adding them to your project. We are working towards adding an even simpler integration model, where you'd only need to include a composer package to add a new feature.
 
 #### Plus endpoints
     
@@ -133,17 +133,18 @@ Please select which permissions you would like to enable (defaults to super). If
 
 #### Using the configuration files
 
-Several aspects of lxHive are controller via YAML configuration files. These are located in the src/xAPI/Config directory. The defaults are in `Config.yml`, however you can override them in `Config.production.yml` or `Config.production.yml` files. The default mode is `production`, however, when developing, you can change by setting the `SLIM_MODE` to `development`.
+Several aspects of lxHive are controlled via YAML configuration files. These are located in the src/xAPI/Config directory. The defaults are in `Config.yml`, however you can override them in `Config.production.yml` or `Config.development.yml` files. The default mode is `production` (subsequently `Config.production.yml` is loaded), however, when developing, you can change it [by setting the `SLIM_MODE` variable](#server-modes) to `development`.
 
 ## Functional tests
 
-The aim of the lxHive is to eventually achieve full (100%) compatibility with ADL's official test suite. We also regularly perform tests using other tools such as our own proprietary test suite, which is available [here](https://github.com/Brightcookie/lxHive-tests).
+The aim of the lxHive is to eventually achieve full (100%) compatibility with ADL's official test suite. We also regularly perform tests using other tools such as our own proprietary test suites, one of which is publicly available [here](https://github.com/sraka1/xAPITests).
 
 ##### Current test status
 | Name | Result |
 |---|---|
 | ADL test suite | NaN% passing |
-| Jasmine test suite | 100% passing |
+| Jasmine (private) test suite | 100% passing |
+| Postman test suite | 100% passing |
 
 ## Semantic versioning
 
@@ -151,4 +152,4 @@ lxHive follows the guidelines of semantic versioning, as described [here](http:/
 
 ## Development guidelines
 
-If you're a developer, we greatly encourage you to open issues, make enhancements and fix any bugs you might. When doing so, you should follow our [[development guidelines|Development guidelines]].
+If you're a developer, we greatly encourage you to open issues, make enhancements and fix any bugs you might find. When doing so, you should follow our [[development guidelines|Development guidelines]].
