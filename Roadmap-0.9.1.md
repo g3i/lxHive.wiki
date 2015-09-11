@@ -1,3 +1,5 @@
+release date: 10/09/2015
+
 0.9.1
 * Meta collection, Spam - log auth/apikey on all POST/PUT/DELETE requests (RM#3047)
 * Include StatementRefs in StatementResults (#1)
