@@ -2,11 +2,11 @@
 
 ##Introduction
 
-lxHive is a new LRS (Learning Record Store), actively developed by Brightcookie Inc. It's main intent is to be an intersection between flexibility, readability and speed.
+lxHive is a new LRS (Learning Record Store), actively developed by [Brightcookie](http://www.brightcookie.com/). It's main intent is to be an intersection between flexibility, readability and speed.
     
 #### Features
 
-* Aims to implement the xAPI spec in its entirety
+* Aims to implement the [xAPI](https://github.com/adlnet/xAPI-Spec) spec in its entirety
 * Follows PSR-0 conventions and coding standard: autoload friendly
 * Built on top of a solid and extensively tested framework - Slim
 * Tested and well-documented
@@ -19,9 +19,9 @@ lxHive is a new LRS (Learning Record Store), actively developed by Brightcookie 
 
 #### Requirements
 
-  * MongoDb
+  * MongoDB
   * PHP >= 5.4, with [mongo extension](http://php.net/manual/en/mongo.installation.php)
-  * Composer
+  * [Composer](https://getcomposer.org/)
   * OpenSSL
   * (optional) PHPUnit to run unit tests.
 
