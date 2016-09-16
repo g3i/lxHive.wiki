@@ -16,7 +16,7 @@ This tutorial goes through the installation and app authorization of lxHive (0.9
 
 * [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 * [Mongo](https://docs.mongodb.com/manual/installation/)
-* [PHP Mongor](http://php.net/manual/en/book.mongo.php)
+* [PHP Mongo](http://php.net/manual/en/book.mongo.php)
 * [PHP Composer](https://getcomposer.org/download/)
 
 ## 1.1 Install lxHive code base
