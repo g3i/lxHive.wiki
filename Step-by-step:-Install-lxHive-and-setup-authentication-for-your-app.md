@@ -22,7 +22,7 @@ This tutorial goes through the installation of lxHive (0.9.x)
 
 ## 1.1 Install lxHive code base
 
-Frowse to your htdocs directory
+Browse to your htdocs directory
 ```bash
 $ cd /home/lrs/www/
 ```
