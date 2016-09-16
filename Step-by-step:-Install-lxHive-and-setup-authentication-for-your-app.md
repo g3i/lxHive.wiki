@@ -1,6 +1,5 @@
-# lxHive installation walktrough
 
-This tutorial goes through the installation of lxHive (0.9.x)
+This tutorial goes through the installation and app authorization of lxHive (0.9.x).
 
 ---------------------------------------
 
