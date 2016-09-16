@@ -1,5 +1,9 @@
 # lxHive installation walktrough
+
+This tutorial goes through the installation of lxHive (0.9.x)
+
 ---------------------------------------
+
 # 1. Installation
 ## 1.0 Assumptions
 
