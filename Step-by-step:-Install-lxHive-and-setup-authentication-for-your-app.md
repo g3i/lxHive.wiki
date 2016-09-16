@@ -415,6 +415,17 @@ var options = {
   }
 };
 
+http.get(options, function(response) {
+        var body = '';
+        response.on('data', function(d) {
+            body += d;
+        });
+        response.on('end', function() {
+            // Data complete, now trigger your callback
+        });
+    });
+
+
 ```
 
 ## 2. Register an oAuth2 client (human login)
