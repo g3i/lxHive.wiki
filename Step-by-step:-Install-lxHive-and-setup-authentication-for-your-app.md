@@ -79,7 +79,23 @@ NameVirtualHost *:80
 </VirtualHost>
 ```
 
+
 save :)
+
+### 1.2.2 Register configuration with server
+
+Register conf
+
+```
+sudo a2ensite mylxhive.com.conf
+```
+
+Reload Apache to apply changes
+
+
+```bash
+$ sudo service apache2 reload
+```
 
 ### 1.2.2 Add hostname to `hosts` file
 
@@ -96,12 +112,6 @@ Add your domain
 ```
 
 save:)
-
-### 1.2.2 Register configuration with server
-
-```bash
-$ sudo service apache2 reload
-```
 
 Verify your server is set up correctly
 
