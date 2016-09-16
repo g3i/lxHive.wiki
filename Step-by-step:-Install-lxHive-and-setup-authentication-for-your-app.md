@@ -42,7 +42,7 @@ Install dependencies
 $ composer install
 ```
 
-## 1.2 Set up Sever
+## 1.2 Set up Server
 
 ### 1.2.1 VirtualHost
 
