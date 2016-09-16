@@ -133,7 +133,7 @@ $ cd /home/lrs/www/lxHive
 $ cat ./src/xAPI/Config/Config.yml
 ```
 
-Look for out for the filesystem settings
+Look for out for the `filesystem` settings
 
 ```
 ...
@@ -147,7 +147,7 @@ filesystem:
 
 ```
 
-`filestsytem.local` defines the storage location relative to the lxhive app root.
+`filestsystem.local` defines the storage location relative to the lxhive app root.
 
 Manually create these folders (This will be automated in future releases)
 
@@ -164,7 +164,7 @@ $ mkdir ./storage/files
 
 ### 1.3.1 Set `rwx` permissions for storage folders
 
-The storage folder and it's subfolders require read/write/create permissions for your webserver.
+The storage folder and it's subfolders require read/write/create permissions for your server.
 There are multiple approaches, depending on your server configuration and your privacy policy.
 
 This may be one way to do it.
@@ -214,12 +214,12 @@ $ ./X setup:db
 Welcome to the setup of lxHive!
 Enter a name for this lxHive instance: sandbox
 Enter the URI of your MongoDB installation (default: "mongodb://127.0.0.1"):
-Connection succesful, MongoDB version 2.6.11.
+Connection successful, MongoDB version 2.6.11.
 Enter the name of your MongoDB database (default: "lxHive"): mylxhive
 DB setup complete!
 ```
 
-## 1.5.2 create (o)Authentiction scopes
+## 1.5.2 create (o)Authentication scopes
 
 ```bash
 $ ./X setup:oauth
@@ -293,7 +293,7 @@ Info:
 }
 ```
 
-Note: When we create users for our applictions then we need to select the permissions *more careful*. See the [xAPI specs](https://github.com/adlnet/xAPI-Spec/blob/master/xAPI.md#oauthscope) for definition of the scopes
+Note: When we create users for our applications then we need to select the permissions *more careful*. See the [xAPI specs](https://github.com/adlnet/xAPI-Spec/blob/master/xAPI.md#oauthscope) for definition of the scopes
 
 ## 1.7. Test the LRS
 
@@ -312,7 +312,7 @@ The `about` endpoint is public and returns some [JSON information about your LRS
 
 # 2. Registering Applications for your LRS
 
-In order to connect your appliction to your LRS you need to authenticate it to lxHvive.
+In order to connect your application to your LRS you need to authenticate it to lxHvive.
 
 We currently support 3 (or more correctly: 2 <sup>1/2</sup>) authentication methods.
 
@@ -425,7 +425,7 @@ More info:
  * https://aaronparecki.com/2012/07/29/2/oauth2-simplified#browser-based-apps
  * https://tools.ietf.org/html/rfc6749#section-4.1
 
-We are going to set up an oAuth2 tokenaccess client on lxHive.
+We are going to set up an oAuth2 token access client on lxHive.
 
 Move into lxhive app root directory.
 
