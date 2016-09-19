@@ -4,20 +4,17 @@ This tutorial goes through the installation and app authorization of lxHive (0.9
 ---------------------------------------
 
 # 1. Installation
-## 1.0 Assumptions
+## 1.0 Prerequisites
 
-- Ubuntu server 16.04 with Apache 2 and Mongo 3.x
-- PHP >= 5.4, with mongo extension installed
-- git installed
-- PHP composer installed
-- you have `sudo` rights
-
-### 1.0.1 Installation instructions which are not covered by this tutorial
-
-* [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
-* [Mongo](https://docs.mongodb.com/manual/installation/)
+* Ubuntu server 16.04
+* Apache 2 
+* PHP >= 5.4
+* [Mongo 3.x](https://docs.mongodb.com/manual/installation/)
 * [PHP Mongo](http://php.net/manual/en/book.mongo.php)
+* [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 * [PHP Composer](https://getcomposer.org/download/)
+* administrator/root/sudo access/permissions
+
 
 ## 1.1 Install lxHive code base
 
@@ -26,17 +23,18 @@ Browse to your htdocs directory
 $ cd /home/lrs/www/
 ```
 
-Fetch repository
+Clone repository from the web
 ```bash
 $ git clone https://github.com/Brightcookie/lxHive.git
 ```
 
-Move into lxhive app root directory
+
+Move into the cloned lxhive app root directory
 ```bash
 $ cd lxHive
 ```
 
-Install dependencies
+Install dependencies with composer
 
 ```bash
 $ composer install
@@ -46,13 +44,13 @@ $ composer install
 
 ### 1.2.1 VirtualHost
 
-Create a `conf` file
+Create an apache `conf` file.
 
 ```bash
 $ sudo nano /etc/apache2/sites-available/mylxhive.com.conf
 ```
 
-Contents
+Populate the file with the following contents and then save. Remember to change the ServerAdmin and ServerName fields.
 
 ```
 NameVirtualHost *:80
@@ -79,12 +77,9 @@ NameVirtualHost *:80
 </VirtualHost>
 ```
 
-
-save :)
-
 ### 1.2.2 Register configuration with server
 
-Register conf
+Enable the configuration
 
 ```
 sudo a2ensite mylxhive.com.conf
@@ -99,30 +94,28 @@ $ sudo service apache2 reload
 
 ### 1.2.2 Add hostname to `hosts` file
 
-Map of your hostname to IP address
+Edit your system's map of hostnames to IP addresses
 
 ```bash
 $ sudo nano /etc/hosts
 ```
 
-Add your domain
+Add your domain and save
 
 ```
-127.0.0.1 myrls.com
+127.0.0.1 mylxhive.com
 ```
-
-save:)
 
 Verify your server is set up correctly
 
 ```bash
-$ ping myrls.com
+$ ping mylxhive.com
 
 # should return something like this
 
-PING myserveralias.com (xx.xxx.xxx.xxx) 56(84) bytes of data.
-64 bytes from myserveralias.com (xx.xxx.xxx.xxx): icmp_seq=1 ttl=54 time=10.3 ms
-64 bytes from myserveralias.com (xx.xxx.xxx.xxx) icmp_seq=2 ttl=54 time=8.17 ms
+PING mylxhive.com (xx.xxx.xxx.xxx) 56(84) bytes of data.
+64 bytes from mylxhive.com (xx.xxx.xxx.xxx): icmp_seq=1 ttl=54 time=10.3 ms
+64 bytes from mylxhive.com (xx.xxx.xxx.xxx) icmp_seq=2 ttl=54 time=8.17 ms
 
 ...
 
@@ -138,11 +131,13 @@ Move into lxhive app root directory
 $ cd /home/lrs/www/lxHive
 ```
 
+Examine the xApi Config file
+
 ```bash
 $ cat ./src/xAPI/Config/Config.yml
 ```
 
-Look for out for the `filesystem` settings
+Find the `filesystem` settings
 
 ```
 ...
@@ -176,7 +171,7 @@ $ mkdir ./storage/files
 The storage folder and it's subfolders require read/write/create permissions for your server.
 There are multiple approaches, depending on your server configuration and your privacy policy.
 
-This may be one way to do it.
+This is just one way to do it.
 
 ```bash
 #set ownership (recursively) to Apache user (Apache2/Ubuntu)
@@ -212,11 +207,11 @@ Create/register your lxHive data storage. This requires two steps:
 $ ./X setup:db
 ```
 
-This starts a prompt sequence:
+This triggers a series of prompts:
 
 * Define  name of your lxHive instance (required)
 * Define the name of your database (required)
-* define the uri of yout database (optional: `enter` for default)
+* Define the uri of your database (optional: `enter` for default)
 
 ```
 $ ./X setup:db
@@ -236,7 +231,7 @@ Setting up default OAuth scopes...
 OAuth scopes configured!
 ```
 
-At this stage your Mongo database was created and populated with the default authentication scopes
+At this stage your Mongo database has been created and populated with the default authentication scopes
 
 ### 1.5.2.1 Verify database (optional)
 
@@ -266,7 +261,7 @@ $ ./X user:create
 
 This starts a prompt sequence:
 
-* Enter user email (required) . The email will be used later to map users to authentication tokens
+* Enter user email (required) . This email will be used later to map users to authentication tokens
 * Enter password (required)
 * Select permissions: As we are creating the admin user we select **super** (`0`).
 
@@ -306,12 +301,12 @@ Note: When we create users for our applications then we need to select the permi
 
 ## 1.7. Test the LRS
 
-At this point your LRS is functional! You can test this by calling the `/about` endpoint.
+At this point your LRS is operational! You can test this by calling the `/about` endpoint.
 
-Either open a browser and go to `http://myrlrs.com/about` or stay in your terminal:
+Either open a browser and go to `http://mylxhive.com/about` or enter the following in your terminal:
 
 ```bash
-$ curl http://myrlrs.com/about`
+$ curl http://mylxhive.com/about`
 {"version":["1.0.2"]}
 ```
 
@@ -321,7 +316,7 @@ The `about` endpoint is public and returns some [JSON information about your LRS
 
 # 2. Registering Applications for your LRS
 
-In order to connect your application to your LRS you need to authenticate it to lxHvive.
+In order to connect your application to your LRS you need to authenticate it with lxHvive.
 
 We currently support 3 (or more correctly: 2 <sup>1/2</sup>) authentication methods.
 
@@ -329,9 +324,9 @@ We currently support 3 (or more correctly: 2 <sup>1/2</sup>) authentication meth
  2. oAuth2 (three-legged): HUMAN-to-LRS
  3. Temporary Access Token: MACHINE/HUMAN-to-LRS
 
-The temporary access token is a more secure way to perform *HTTP Basic Authentication* without leaking your password/secret. See [our Wiki](https://github.com/Brightcookie/lxHive/wiki/Issuing-temporary-access-tokens) more info.
+The temporary access token is a more secure way to perform *HTTP Basic Authentication* without leaking your password/secret. See [our Wiki](https://github.com/Brightcookie/lxHive/wiki/Issuing-temporary-access-tokens) for more info.
 
-## 1. Register a Basic Token
+## 1. Registering a Basic Token
 
 Move into lxhive app root directory.
 
@@ -439,9 +434,7 @@ http.get(options, function(response) {
 
 ## 2. Register an oAuth2 client (human login)
 
-lxHive oAuth2 is a browser based login. In short: Your app forwards the user to a login page on your LRS. After successful logging in the user gets redirected back to your app. A detailed explanation is outside of the scope of this document.
-
-More info:
+lxHive oAuth2 is a browser based login. In short: Your app forwards the user to a login page on your LRS. After successfully logging in the user gets redirected back to your app. A more detailed explanation can be found in the following resources:
  * https://aaronparecki.com/2012/07/29/2/oauth2-simplified#browser-based-apps
  * https://tools.ietf.org/html/rfc6749#section-4.1
 
@@ -463,7 +456,7 @@ This starts a prompt sequence:
 
 * Enter name (required)
 * Enter description (required)
-* Enter the redirect URI: This is the (absolute) Url of your app your user will get redirected to this url after a successful login.
+* Enter the redirect URI: This is the (absolute) Url of your app. Your user will get redirected to this url after a successful login.
 
 ```bash
 $ ./X oauth:client:create
