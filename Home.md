@@ -58,7 +58,7 @@ Extending lxHive is easy. It's as simple as creating a couple new classes and ad
     
 lxHive was written ground up with the goal of being easily extensible. As such, it is simple to add your own endpoints in the Plus namespace. To add a new basic endpoint you will most likely create 3 files - a controller, residing in the "Resource/{version}" folder, a "Service" where you manipulate/parse any data that needs to be presented and a "View" which is then presented to the user. More advanced use cases may require adding a new MongoDB collection and documents. 
 
-A complete tutorial to creating a new Plus endpoint can be found in [[Creating a new plus endpoint|Creating a new plus endpoint]].
+* see [[Creating a new plus endpoint|Creating a new plus endpoint]].
 
 ## xAPI Versioning
 
@@ -67,6 +67,7 @@ When issuing all requests, except to /about and /oauth endpoints, you must inclu
 ## Server modes
 
 lxHive can run either in development or production mode. When in development mode, stack traces are printed when errors and exceptions are raised instead of their xAPI spec counterparts. **This is important when testing xAPI spec compliance, as you will get several failures if you do not switch to production mode.**
+
 The server mode can be specified during setup, written directly in your Config.yml file or overridden using the SLIM_MODE environment variable. The names of the modes for production and development are "production" and "development", respectively.
 
 ## Authorisation model
@@ -91,60 +92,15 @@ lxHive supports OAuth 2.0 out of the box. Currently, we support the "Auth Code" 
 
 #### Using the console
 
-The **X** tool is the lxHive administrators' best friend. It enables you to administrate all parts of the LRS, ranging from setting up MongoDB indexes, adding OAuth clients, Basic auth tokens, new users, etc. This goes without saying, but you should restrict access to this tool only to administrators, as it provides full access to all LRS data.
-
-** This is the current command set available via X: **
-
-```
-Available commands:
- help                  Displays help for a command
- list                  Lists commands
-auth
- auth:basic:create     Creates a new basic auth token
- auth:basic:delete     Deletes a token
- auth:basic:expire     Expires a token
- auth:basic:list       List tokens
- auth:scope:create     Creates a new authentication scope!
-oauth
- oauth:client:create   Creates a new OAuth client
- oauth:client:list     Lists OAuth clients
-setup
- setup:db              Sets up the MongoDB database
- setup:oauth           Sets up default OAuth scopes
-user
- user:create           Creates a new user
-```
-
-**Tip:** Multi-select commands accept comma-separated values
-
-```
-Please select which permissions you would like to enable (defaults to super). If you select super, all other permissions are also inherited: 
-  [0] super
-  [1] statements/read
-  [2] statements/read/mine
-  [3] attachments
-  [4] state
-  [5] profile
-  [6] define
-  [7] all/read
-  [8] all
- > 1,3,4
-```
+* see [[Using the X Console|Using the X Console]]
 
 #### Using the configuration files
 
-Several aspects of lxHive are controlled via YAML configuration files. These are located in the src/xAPI/Config directory. The defaults are in `Config.yml`, however you can override them in `Config.production.yml` or `Config.development.yml` files. The default mode is `production` (subsequently `Config.production.yml` is loaded), however, when developing, you can change it [by setting the `SLIM_MODE` variable](#server-modes) to `development`.
+* see [[Using the configuration files | Using the configuration files]]
 
 ## Functional tests
 
 The aim of the lxHive is to eventually achieve full (100%) compatibility with ADL's official test suite. We also regularly perform tests using other tools such as our own proprietary test suites, one of which is publicly available [here](https://github.com/sraka1/xAPITests).
-
-##### Current test status
-| Name | Result |
-|---|---|
-| ADL test suite | NaN% passing |
-| Jasmine (private) test suite | 100% passing |
-| Postman test suite | 100% passing |
 
 ## Semantic versioning
 

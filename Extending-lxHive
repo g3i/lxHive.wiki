@@ -1,0 +1,5 @@
+Extending lxHive is easy. It's as simple as creating a couple new classes and adding them to your project. 
+
+We are working towards adding an even simpler integration model (0.9.2), where you'd only need to include a composer package to add a new feature.
+
+`@TODO`
