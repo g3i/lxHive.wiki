@@ -108,7 +108,7 @@ Add your domain and save
 127.0.0.1 mylxhive.com
 ```
 
-Verify your server is set up correctly
+### 1.2.3 Verify your server is set up correctly
 
 ```bash
 $ ping mylxhive.com
@@ -122,6 +122,8 @@ PING mylxhive.com (xx.xxx.xxx.xxx) 56(84) bytes of data.
 ...
 
 ```
+
+Note: Some environments might block `ping` requests.
 
 ## 1.3 Set up lxHive local file storage
 
