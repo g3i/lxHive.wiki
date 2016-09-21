@@ -124,7 +124,7 @@ PING mylxhive.com (xx.xxx.xxx.xxx) 56(84) bytes of data.
 ```
 
 * Note: Some environments might block `ping` requests.
-* Note: There is NO root resource (`/`), so http requests to mylxhive.com will always with `404 Not Found`
+* Note: There is NO root endpoint (`/`), requests to `http:(s)://mylxhive.com/` will always return `404 Not Found`
 
 ## 1.3 Set up lxHive local file storage
 
@@ -318,6 +318,7 @@ $ curl http://mylxhive.com/about`
 The `about` endpoint is public and returns some [JSON information about your LRS](https://github.com/adlnet/xAPI-Spec/blob/master/xAPI.md#aboutresource)
 
 * Note: The `/about` is the **ONLY** public resource available on lxHive
+* Note: There is NO root endpoint (`/`), requests to `http:(s)://mylxhive.com/` will always return `404 Not Found`
 
 ---------------------------------------
 
