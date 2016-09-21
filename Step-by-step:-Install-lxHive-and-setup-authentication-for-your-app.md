@@ -316,6 +316,8 @@ $ curl http://mylxhive.com/about`
 
 The `about` endpoint is public and returns some [JSON information about your LRS](https://github.com/adlnet/xAPI-Spec/blob/master/xAPI.md#aboutresource)
 
+> The `/about` is the sole public resource available on lxHive
+
 ---------------------------------------
 
 # 2. Registering Applications for your LRS
