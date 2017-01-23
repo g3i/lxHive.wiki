@@ -165,10 +165,10 @@ Manually create these folders (This will be automated in future releases)
 $ pwd
 /home/lrs/www/lxHive
 
-# create folder /home/lrs/www/lxHive/storage
-$ mkdir ./storage
-# create folder /home/lrs/www/lxHive/storage/files
-$ mkdir ./storage/files
+# create folder /home/lrs/www/lxHive/storage/files and /home/lrs/www/lxHive/storage/logs
+$ mkdir -p ./storage/files
+$ mkdir -p ./storage/logs
+
 ```
 
 ### 1.3.1 Set `rwx` permissions for storage folders
