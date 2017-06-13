@@ -1,6 +1,6 @@
 # ![lxHive](https://github.com/Brightcookie/lxHive/raw/master/public/assets/images/lxHive.logo.png)
 
-##Introduction
+## Introduction
 
 lxHive is a new LRS (Learning Record Store), actively developed by [Brightcookie](http://www.brightcookie.com/). It's main intent is to be an intersection between flexibility, readability and speed.
     
@@ -15,7 +15,7 @@ lxHive is a new LRS (Learning Record Store), actively developed by [Brightcookie
 
 * 1.0.3
 
-##Installation
+## Installation
 
 #### Requirements
 
