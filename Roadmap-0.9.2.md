@@ -1,3 +1,5 @@
+> This document is outdated.
+
 Note: This milestone is not set in stone yet. Discussed improvements:
 
 * ~~CMI interaction validation layer~~
