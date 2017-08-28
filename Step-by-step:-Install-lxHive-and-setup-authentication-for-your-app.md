@@ -1,5 +1,5 @@
 
-This tutorial goes through the installation and app authorization of lxHive (0.9.x).
+This tutorial goes through the installation and app authorization of lxHive (`0.9.x`).
 
 This tutorial uses the domain mylxhive.com and the email admin@mylxhive.com as examples. You should replace any occurrences of these with your own site name and email.
 
