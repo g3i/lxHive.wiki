@@ -46,7 +46,7 @@ The permission array matches the one described in the [xAPI spec](https://github
 
 `expiresAt` should be an ISO8601 conformant string OR a unix timestamp. 
 
-The default expiry time is 3600 seconds (1 hour). The default user permission (when creating a new user) is `all`, enabling access to all xAPI endpoints. 
+~~The default expiry time is 3600 seconds (1 hour)~~ (#222). The default user permission (when creating a new user) is `all`, enabling access to all xAPI endpoints. 
 
 ###### Response
 ````
