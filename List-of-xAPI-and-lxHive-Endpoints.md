@@ -10,8 +10,8 @@
 |  /OAuth/login         | -             | -     | x     | x     | -      |                                              | [rfc6749](https://tools.ietf.org/html/rfc6749#section-4.1),<br>[xAPI, section 6.4](https://github.com/adlnet/xAPI-Spec/blob/1.0.2/xAPI.md#64-security)
 |  /OAuth/authorize     | 1.0.2         | -     | x     | x     | -      |                                              | [rfc6749](https://tools.ietf.org/html/rfc6749#section-4.1),<br>[xAPI, section 6.4](https://github.com/adlnet/xAPI-Spec/blob/1.0.2/xAPI.md#64-security)
 |  /OAuth/token         | 1.0.2         | -     | x     | -     | -      |                                              | [rfc6749](https://tools.ietf.org/html/rfc6749#section-4.1),<br>[xAPI, section 6.4](https://github.com/adlnet/xAPI-Spec/blob/1.0.2/xAPI.md#64-security)
-|  /auth/tokens         | -             |       | x     | x     | x      | create, get, delete temporary basic token    | [lxHive wiki](https://github.com/Brightcookie/lxHive/wiki/Issuing-temporary-access-tokens)
-                                                                                                                        | [lxHive wiki](https://github.com/Brightcookie/lxHive/wiki/Issuing-temporary-access-tokens)
+|  /auth/tokens         | -             |       | x     | x     | x      | create, get, delete temporary basic token    | [lxHive wiki](https://github.com/g3i/lxHive/wiki/Issuing-temporary-access-tokens)
+                                                                                                                        | [lxHive wiki](https://github.com/g3i/lxHive/wiki/Issuing-temporary-access-tokens)
 ### 1.0.3
 
 | endpoint              | xAPI version  | PUT   | POST  | GET   | DELETE | Notes                                        | Links
@@ -20,7 +20,7 @@
 |  /OAuth/login         | -             | -     | x     | x     | -      |                                              | [rfc6749](https://tools.ietf.org/html/rfc6749#section-4.1),<br>[xAPI, section 4.0](https://github.com/adlnet/xAPI-Spec/blob/master/xAPI-Communication.md#40-authentication)
 |  /OAuth/authorize     | 1.0.2         | -     | x     | x     | -      |                                              | [rfc6749](https://tools.ietf.org/html/rfc6749#section-4.1),<br>[xAPI, section 4.0](https://github.com/adlnet/xAPI-Spec/blob/master/xAPI-Communication.md#40-authentication)
 |  /OAuth/token         | 1.0.2         | -     | x     | -     | -      |                                              | [rfc6749](https://tools.ietf.org/html/rfc6749#section-4.1),<br>[xAPI, section 4.0](https://github.com/adlnet/xAPI-Spec/blob/master/xAPI-Communication.md#40-authentication)
-|  /auth/tokens         | -             |       | x     | x     | x      | create, get, delete temporary basic token    | [lxHive wiki](https://github.com/Brightcookie/lxHive/wiki/Issuing-temporary-access-tokens)
+|  /auth/tokens         | -             |       | x     | x     | x      | create, get, delete temporary basic token    | [lxHive wiki](https://github.com/g3i/lxHive/wiki/Issuing-temporary-access-tokens)
 
 ## xAPI Endpoints
 

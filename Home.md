@@ -1,9 +1,9 @@
-# ![lxHive](https://github.com/Brightcookie/lxHive/raw/master/public/assets/images/lxHive.logo.png)
+# ![lxHive](https://github.com/g3i/lxHive/raw/master/public/assets/images/lxHive.logo.png)
 
 ## Introduction
 
-lxHive is a new LRS (Learning Record Store), actively developed by [Brightcookie](http://www.brightcookie.com/). It's main intent is to be an intersection between flexibility, readability and speed.
-    
+lxHive is a new LRS (Learning Record Store), actively developed by ~~[Brightcookie](http://www.brightcookie.com/)~~ [G3 International](http://www.g3i.com.au/). It's main intent is to be an intersection between flexibility, readability and speed.
+
 #### Features
 
 * Aims to implement the [xAPI](https://github.com/adlnet/xAPI-Spec) spec in its entirety
@@ -30,17 +30,17 @@ You should use `composer` to install lxHive. It will automatically install any d
 ### API
 
 #### xAPI introduction
-    
+
 [xAPI](https://github.com/adlnet/xAPI-Spec) is a service that allows for statements of experience to be delivered to and stored securely in a Learning Record Store (LRS). The xAPI specification is maintainted by the Advanced Distributed Learning (ADL) Initiative, sponsored by the Office of the United States Under Secretary of Defense for Personnel and Readiness.
 
 #### Supported xAPI endpoints
 
-All [xAPI endpoints](https://github.com/adlnet/xAPI-Spec/blob/master/xAPI.md#AppendixF), as specified by the xAPI spec, are supported. 
+All [xAPI endpoints](https://github.com/adlnet/xAPI-Spec/blob/master/xAPI.md#AppendixF), as specified by the xAPI spec, are supported.
 
 #### Additional endpoints and parameters
 
 In addition, lxHive supports several additional, non-spec endpoints and parameters by default.
-    
+
 These include:
 
 * ##### [[Temporary authentication token generation [POST /auth/tokens]|Issuing temporary access tokens]]
@@ -49,14 +49,14 @@ These include:
 An additional `count` parameter is provided in the root of the returned document to help developers iterate through all of the Statements.
 
 Stored statements with file attachments are always served as type `application/json` with a `fileUrl` (GET).
-    
+
 ## Extending lxHive
 
 Extending lxHive is easy. It's as simple as creating a couple new classes and adding them to your project. We are working towards adding an even simpler integration model, where you'd only need to include a composer package to add a new feature.
 
 #### Plus endpoints
-    
-lxHive was written ground up with the goal of being easily extensible. As such, it is simple to add your own endpoints in the Plus namespace. To add a new basic endpoint you will most likely create 3 files - a controller, residing in the "Resource/{version}" folder, a "Service" where you manipulate/parse any data that needs to be presented and a "View" which is then presented to the user. More advanced use cases may require adding a new MongoDB collection and documents. 
+
+lxHive was written ground up with the goal of being easily extensible. As such, it is simple to add your own endpoints in the Plus namespace. To add a new basic endpoint you will most likely create 3 files - a controller, residing in the "Resource/{version}" folder, a "Service" where you manipulate/parse any data that needs to be presented and a "View" which is then presented to the user. More advanced use cases may require adding a new MongoDB collection and documents.
 
 * see [[Creating a new plus endpoint|Plus endpoints]].
 
@@ -79,15 +79,15 @@ A client is the application that is requesting the permissions in the users' nam
 #### Agents
 
 An agent is classified as a Person, which is the actual end-user performing all the actions that need to be tracked via xAPI.
-    
+
 #### Basic authentication
 
-lxHive supports basic authentication as a method to authenticate. At the moment, setting up a basic token is recommended for machine-to-machine communication and for creation of administrative *supertokens*. 
-    
+lxHive supports basic authentication as a method to authenticate. At the moment, setting up a basic token is recommended for machine-to-machine communication and for creation of administrative *supertokens*.
+
 #### OAuth
 
 lxHive supports OAuth 2.0 out of the box. Currently, we support the "Auth Code" flow. It is the preferred method of authentication when dealing with end users (real humans).
-    
+
 ## Administration
 
 #### Using the console

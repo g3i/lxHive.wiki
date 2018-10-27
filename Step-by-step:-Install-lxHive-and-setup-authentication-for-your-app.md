@@ -27,7 +27,7 @@ $ cd /home/lrs/www/
 
 Clone repository from the web
 ```bash
-$ git clone https://github.com/Brightcookie/lxHive.git
+$ git clone https://github.com/g3i/lxHive.git
 ```
 
 
@@ -332,7 +332,7 @@ We currently support 3 (or more correctly: 2 <sup>1/2</sup>) authentication meth
  2. oAuth2 (three-legged): HUMAN-to-LRS
  3. Temporary Access Token: MACHINE/HUMAN-to-LRS
 
-The temporary access token is a more secure way to perform *HTTP Basic Authentication* without leaking your password/secret. See [our Wiki](https://github.com/Brightcookie/lxHive/wiki/Issuing-temporary-access-tokens) for more info.
+The temporary access token is a more secure way to perform *HTTP Basic Authentication* without leaking your password/secret. See [our Wiki](https://github.com/g3i/lxHive/wiki/Issuing-temporary-access-tokens) for more info.
 
 ## 1. Registering a Basic Token
 
